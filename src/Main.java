@@ -25,11 +25,13 @@ public class Main {
             System.out.println(
                     "3. Complete Task");
             System.out.println(
-                    "4. Check Progress");
+                "4. Delete Task");
             System.out.println(
-                    "5. Get Recommendation");
+                    "5. Check Progress");
             System.out.println(
-                    "6. Exit");
+                    "6. Get Recommendation");
+            System.out.println(
+                    "7. Exit");
 
             System.out.print(
                     "Choice: ");
@@ -87,22 +89,39 @@ public class Main {
                             num - 1);
 
                     break;
-
                 case 4:
+
+                    manager.viewTasks();
+
+                    System.out.print(
+                            "Task Number To Delete: "
+                    );
+
+                    int deleteNum =
+                            Integer.parseInt(
+                                    scanner.nextLine()
+                            );
+
+                    manager.deleteTask(
+                            deleteNum - 1
+                    );
+
+                    break;                        
+                case 5:
 
                     ScheduleChecker.checkProgress(
                             manager.getTasks());
 
                     break;
 
-                case 5:
+                case 6:
 
                     RecommendationEngine.recommend(
                             manager.getTasks());
 
                     break;
 
-                case 6:
+                case 7:
 
                     manager.saveTasks();
 

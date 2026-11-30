@@ -68,6 +68,26 @@ public class TaskManager {
             );
         }
     }
+    
+    public void deleteTask(int index) {
+
+        if (index >= 0 && index < tasks.size()) {
+
+            System.out.println(
+                    "Deleted: "
+                    + tasks.get(index)
+            );
+
+            tasks.remove(index);
+
+        } else {
+
+            System.out.println(
+                    "Invalid task number."
+            );
+        }
+    }
+
 
     public ArrayList<Task> getTasks() {
         return tasks;
