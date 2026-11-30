@@ -4,7 +4,8 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner =
+                new Scanner(System.in);
 
         TaskManager manager =
                 new TaskManager();
@@ -14,14 +15,24 @@ public class Main {
         while (running) {
 
             System.out.println();
-            System.out.println("===== Student Planner =====");
-            System.out.println("1. Add Task");
-            System.out.println("2. View Tasks");
-            System.out.println("3. Complete Task");
-            System.out.println("4. Check Progress");
-            System.out.println("5. Exit");
+            System.out.println(
+                    "===== Student Planner =====");
 
-            System.out.print("Choice: ");
+            System.out.println(
+                    "1. Add Task");
+            System.out.println(
+                    "2. View Tasks");
+            System.out.println(
+                    "3. Complete Task");
+            System.out.println(
+                    "4. Check Progress");
+            System.out.println(
+                    "5. Get Recommendation");
+            System.out.println(
+                    "6. Exit");
+
+            System.out.print(
+                    "Choice: ");
 
             int choice =
                     Integer.parseInt(
@@ -33,17 +44,26 @@ public class Main {
 
                     System.out.print(
                             "Task Name: ");
+
                     String title =
                             scanner.nextLine();
 
                     System.out.print(
                             "Category (Assignment/Study/Gym/Personal): ");
+
                     String category =
+                            scanner.nextLine();
+
+                    System.out.print(
+                            "Due Date (YYYY-MM-DD): ");
+
+                    String dueDate =
                             scanner.nextLine();
 
                     manager.addTask(
                             title,
-                            category);
+                            category,
+                            dueDate);
 
                     break;
 
@@ -77,15 +97,26 @@ public class Main {
 
                 case 5:
 
+                    RecommendationEngine.recommend(
+                            manager.getTasks());
+
+                    break;
+
+                case 6:
+
+                    manager.saveTasks();
+
                     running = false;
-                    System.out.println("Goodbye.");
+
+                    System.out.println(
+                            "Goodbye.");
+
                     break;
 
                 default:
 
                     System.out.println(
-                            "Invalid choice."
-                    );
+                            "Invalid choice.");
             }
         }
 
