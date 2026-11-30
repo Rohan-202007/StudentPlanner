@@ -35,6 +35,10 @@ public class ScheduleChecker {
             System.out.println(
                     "Status: Behind Schedule"
             );
+            
+            System.out.println(
+                    "Consider completing more tasks today."
+            );
 
         } else if (completionRate < 0.8) {
 
