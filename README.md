@@ -1,50 +1,126 @@
 # StudentPlanner
-StudentPlanner is a Java-based productivity application that helps students organize assignments, study sessions, gym schedules, and personal activities in one place. The program tracks a user's daily schedule and can identify when they are falling behind on important tasks.
 
-# MVP Scope
-The first version of the project will include:
+StudentPlanner is a Java-based productivity application that helps students organize assignments, study sessions, gym schedules, and personal activities in one place.
 
-Creating and managing tasks
-Assignment tracking
-Study schedule tracking
-Gym schedule tracking
-Free-time planning
-Daily dashboard
-Progress tracking
-Basic alerts when a user falls behind schedule
+## The Problem
 
-# Future Plans (Version 2.0+)
-Phone notifications
-Google Calendar integration
-Automated schedule recommendations
-Productivity analytics
-Recurring schedules
-Long-term goal tracking
+Students often manage assignments, studying, workouts, and personal commitments across multiple apps, calendars, and notes. This makes it difficult to stay organized and keep track of deadlines.
 
-# Tech Stack
-Java
-Java Swing (GUI)
-Java Collections Framework
-Java Time API
-Java File I/O
-JSON data storage
-Git
-GitHub
-Project Structure
-src/
-tests/
-docs/
-data/
+StudentPlanner provides a simple way to manage tasks and monitor progress toward completing them.
 
-# Development Plan
-Set up GitHub repository and Java project structure
-Create task and schedule data models
-Build add/save task functionality
-Create task viewing and editing features
-Implement completion tracking and priorities
-Build daily dashboard
-Add progress tracking and alert system
-Test application and polish UI
+## How It Works
 
-# Authors
-Rohan
+Users can create tasks, assign categories, set due dates, mark tasks as completed, delete tasks, and track overall progress.
+
+The application stores tasks locally so they persist between sessions, allowing users to save their schedules and continue where they left off.
+
+The original project plan was to build a graphical user interface (GUI). For the MVP, the project was implemented as a terminal-based application so the core planning and task-management functionality could be completed reliably. A future version of the project will expand the planner into a full GUI application with a more user-friendly interface.
+
+The application also includes a recommendation system that provides workload suggestions based on unfinished tasks.
+
+## Tech Stack
+
+- Java
+- Java Collections Framework
+- Java File I/O
+- Local file storage
+- Git
+- GitHub
+
+## Setup Instructions
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Rohan-202007/StudentPlanner.git
+```
+
+Move into the project directory:
+
+```bash
+cd StudentPlanner
+```
+
+Compile the project:
+
+```bash
+javac src/*.java
+```
+
+Run the application:
+
+```bash
+java -cp src Main
+```
+
+## Example Usage
+
+Add a task:
+
+```text
+1
+Physics Homework
+Assignment
+2026-11-10
+```
+
+View tasks:
+
+```text
+1. Physics Homework | Assignment | Due: 2026-11-10 | Incomplete
+```
+
+Complete a task:
+
+```text
+Task completed.
+```
+
+Get a recommendation:
+
+```text
+Recommendation:
+Focus on completing assignments first.
+```
+
+## Features
+
+### MVP Features
+
+- Add tasks
+- View tasks
+- Complete tasks
+- Delete tasks
+- Due dates
+- Progress tracking
+- Save and load tasks
+
+### Additional Feature
+
+- Recommendation engine for workload management
+
+## Roadmap
+
+- [x] Set up GitHub repository and project structure
+- [x] Create task model
+- [x] Build task management system
+- [x] Add task completion tracking
+- [x] Add due dates
+- [x] Add task deletion
+- [x] Implement persistent file storage
+- [x] Build progress tracking
+- [x] Implement recommendation engine
+- [ ] Mobile notifications
+- [ ] Graphical user interface (GUI)
+- [ ] Google Calendar integration
+- [ ] Productivity analytics dashboard
+- [ ] Recurring tasks
+- [ ] Long-term goal tracking
+
+## Demo
+
+YouTube video link goes here
+
+## Author
+
+Rohan Ethiraj
