@@ -2,11 +2,13 @@ public class Task {
 
     private String title;
     private String category;
+    private String dueDate;
     private boolean completed;
 
-    public Task(String title, String category) {
+    public Task(String title, String category, String dueDate) {
         this.title = title;
         this.category = category;
+        this.dueDate = dueDate;
         this.completed = false;
     }
 
@@ -16,6 +18,10 @@ public class Task {
 
     public String getCategory() {
         return category;
+    }
+
+    public String getDueDate() {
+        return dueDate;
     }
 
     public boolean isCompleted() {
@@ -28,7 +34,11 @@ public class Task {
 
     @Override
     public String toString() {
-        return title + " | " + category + " | "
+        return title + " | "
+                + category
+                + " | Due: "
+                + dueDate
+                + " | "
                 + (completed ? "Completed" : "Incomplete");
     }
 }
